@@ -1,5 +1,10 @@
-
 {
   "version": 1,
-  "files": {}
+  "files": {
+    "info bangunan": {
+      "type": "image",
+      "file": "media/info-bangunan.jpg",
+      "caption": "Informasi Bangunan"
+    }
+  }
 }
